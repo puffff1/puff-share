@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T09:43:41.113Z",
+  "generatedAt": "2026-11-29T14:57:40.740Z",
   "folders": [
     {
       "name": "App",
@@ -21,7 +21,7 @@
     },
     {
       "name": "插件",
-      "count": 14
+      "count": 15
     },
     {
       "name": "美化",
@@ -806,6 +806,22 @@
       ],
       "description": "",
       "updatedAt": "2026-11-07T10:14:50+08:00"
+    },
+    {
+      "folder": "插件",
+      "name": "在聊天页面拍照片发送相机",
+      "type": "dir",
+      "path": "资源/插件/在聊天页面拍照片发送相机",
+      "files": [
+        "资源/插件/在聊天页面拍照片发送相机/puff-camera_1_.js"
+      ],
+      "images": [
+        "资源/插件/在聊天页面拍照片发送相机/1000061503.jpg",
+        "资源/插件/在聊天页面拍照片发送相机/1000061505.jpg",
+        "资源/插件/在聊天页面拍照片发送相机/封面.jpg"
+      ],
+      "description": "",
+      "updatedAt": "2026-11-29T22:57:17+08:00"
     },
     {
       "folder": "插件",
