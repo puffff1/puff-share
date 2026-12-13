@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T03:03:14.020Z",
+  "generatedAt": "2026-12-13T17:59:58.841Z",
   "folders": [
     {
       "name": "App",
@@ -25,7 +25,7 @@
     },
     {
       "name": "美化",
-      "count": 72
+      "count": 73
     },
     {
       "name": "表情包",
@@ -1868,6 +1868,21 @@
       "images": [],
       "description": "",
       "updatedAt": "2026-09-25T23:38:07+08:00"
+    },
+    {
+      "folder": "美化",
+      "name": "蓝色系",
+      "type": "dir",
+      "path": "资源/美化/蓝色系",
+      "files": [
+        "资源/美化/蓝色系/蓝色2.json"
+      ],
+      "images": [
+        "资源/美化/蓝色系/Screenshot_20261214_015705_os.puff.app.jpg",
+        "资源/美化/蓝色系/封面.jpg"
+      ],
+      "description": "",
+      "updatedAt": "2026-12-14T01:59:34+08:00"
     },
     {
       "folder": "美化",
