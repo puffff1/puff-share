@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:31:19.338Z",
+  "generatedAt": "2026-12-14T19:43:42.167Z",
   "folders": [
     {
       "name": "App",
@@ -25,7 +25,7 @@
     },
     {
       "name": "美化",
-      "count": 75
+      "count": 74
     },
     {
       "name": "表情包",
@@ -2107,20 +2107,6 @@
       ],
       "description": "",
       "updatedAt": "2026-11-13T14:19:29+08:00"
-    },
-    {
-      "folder": "美化",
-      "name": "雾灰兔",
-      "type": "dir",
-      "path": "资源/美化/雾灰兔",
-      "files": [
-        "资源/美化/雾灰兔/雾灰兔.json"
-      ],
-      "images": [
-        "资源/美化/雾灰兔/封面.jpg"
-      ],
-      "description": "",
-      "updatedAt": "2026-12-15T03:30:55+08:00"
     },
     {
       "folder": "美化",
