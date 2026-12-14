@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:27:41.426Z",
+  "generatedAt": "2026-12-14T19:31:19.338Z",
   "folders": [
     {
       "name": "App",
@@ -2114,15 +2114,13 @@
       "type": "dir",
       "path": "资源/美化/雾灰兔",
       "files": [
-        "资源/美化/雾灰兔/雾灰兔.json",
-        "资源/美化/雾灰兔/雾灰兔_置顶加深版_.json"
+        "资源/美化/雾灰兔/雾灰兔.json"
       ],
       "images": [
-        "资源/美化/雾灰兔/Screenshot_20261215_032406_os.puff.app.jpg",
         "资源/美化/雾灰兔/封面.jpg"
       ],
       "description": "",
-      "updatedAt": "2026-12-15T03:27:12+08:00"
+      "updatedAt": "2026-12-15T03:30:55+08:00"
     },
     {
       "folder": "美化",
