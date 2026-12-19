@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:56:41.927Z",
+  "generatedAt": "2026-12-19T17:27:55.806Z",
   "folders": [
     {
       "name": "App",
@@ -29,7 +29,7 @@
     },
     {
       "name": "表情包",
-      "count": 75
+      "count": 76
     },
     {
       "name": "装扮",
@@ -2989,6 +2989,20 @@
       ],
       "description": "",
       "updatedAt": "2026-10-20T08:00:31+08:00"
+    },
+    {
+      "folder": "表情包",
+      "name": "点点兔 by猫儿甜酒",
+      "type": "dir",
+      "path": "资源/表情包/点点兔 by猫儿甜酒",
+      "files": [
+        "资源/表情包/点点兔 by猫儿甜酒/点点兔_带预览_by猫儿甜酒.docx"
+      ],
+      "images": [
+        "资源/表情包/点点兔 by猫儿甜酒/1000161571.jpg"
+      ],
+      "description": "",
+      "updatedAt": "2026-12-20T01:27:27+08:00"
     },
     {
       "folder": "表情包",
