@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:00:42.660Z",
+  "generatedAt": "2026-12-21T23:39:35.782Z",
   "folders": [
     {
       "name": "App",
@@ -21,7 +21,7 @@
     },
     {
       "name": "插件",
-      "count": 15
+      "count": 16
     },
     {
       "name": "美化",
@@ -849,6 +849,21 @@
       ],
       "description": "",
       "updatedAt": "2026-11-07T10:14:50+08:00"
+    },
+    {
+      "folder": "插件",
+      "name": "和char一起观影呀",
+      "type": "dir",
+      "path": "资源/插件/和char一起观影呀",
+      "files": [
+        "资源/插件/和char一起观影呀/puff-watch-room15.js"
+      ],
+      "images": [
+        "资源/插件/和char一起观影呀/8583eb5dd6a768dfb657ec51f6a38329.jpg",
+        "资源/插件/和char一起观影呀/封面.jpg"
+      ],
+      "description": "",
+      "updatedAt": "2026-12-22T07:39:06+08:00"
     },
     {
       "folder": "插件",
