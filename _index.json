@@ -1,11 +1,11 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:27:55.806Z",
+  "generatedAt": "2026-12-21T11:59:58.862Z",
   "folders": [
     {
       "name": "App",
-      "count": 11
+      "count": 12
     },
     {
       "name": "repo",
@@ -149,6 +149,22 @@
       ],
       "description": "",
       "updatedAt": "2026-09-24T13:47:44+08:00"
+    },
+    {
+      "folder": "App",
+      "name": "自律大杂烩",
+      "type": "dir",
+      "path": "资源/App/自律大杂烩",
+      "files": [
+        "资源/App/自律大杂烩/puff-sprout-life.js"
+      ],
+      "images": [
+        "资源/App/自律大杂烩/IMG_9842.png",
+        "资源/App/自律大杂烩/IMG_9844.png",
+        "资源/App/自律大杂烩/封面.png"
+      ],
+      "description": "",
+      "updatedAt": "2026-12-21T19:59:28+08:00"
     },
     {
       "folder": "App",
