@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:59:58.862Z",
+  "generatedAt": "2026-12-21T14:43:06.106Z",
   "folders": [
     {
       "name": "App",
@@ -13,7 +13,7 @@
     },
     {
       "name": "世界书",
-      "count": 16
+      "count": 17
     },
     {
       "name": "其他",
@@ -429,6 +429,20 @@
       ],
       "description": "",
       "updatedAt": "2026-11-19T06:18:16+08:00"
+    },
+    {
+      "folder": "世界书",
+      "name": "《各类型非现代char社会化教程 》Anu南瓜🎃",
+      "type": "dir",
+      "path": "资源/世界书/《各类型非现代char社会化教程 》Anu南瓜🎃",
+      "files": [
+        "资源/世界书/《各类型非现代char社会化教程 》Anu南瓜🎃/各类型非现代char社会化教程_Anu南瓜_.docx"
+      ],
+      "images": [
+        "资源/世界书/《各类型非现代char社会化教程 》Anu南瓜🎃/封面.jpg"
+      ],
+      "description": "",
+      "updatedAt": "2026-12-21T22:42:25+08:00"
     },
     {
       "folder": "世界书",
