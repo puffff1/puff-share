@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:43:06.106Z",
+  "generatedAt": "2026-12-21T20:00:42.660Z",
   "folders": [
     {
       "name": "App",
@@ -156,7 +156,8 @@
       "type": "dir",
       "path": "资源/App/自律大杂烩",
       "files": [
-        "资源/App/自律大杂烩/puff-sprout-life.js"
+        "资源/App/自律大杂烩/puff-sprout-life.js",
+        "资源/App/自律大杂烩/puff-sprout-life_5.js"
       ],
       "images": [
         "资源/App/自律大杂烩/IMG_9842.png",
@@ -164,7 +165,7 @@
         "资源/App/自律大杂烩/封面.png"
       ],
       "description": "",
-      "updatedAt": "2026-12-21T19:59:28+08:00"
+      "updatedAt": "2026-12-22T04:00:10+08:00"
     },
     {
       "folder": "App",
