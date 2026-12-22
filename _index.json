@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:17:55.258Z",
+  "generatedAt": "2026-12-22T07:18:25.990Z",
   "folders": [
     {
       "name": "App",
@@ -25,7 +25,7 @@
     },
     {
       "name": "美化",
-      "count": 77
+      "count": 78
     },
     {
       "name": "表情包",
@@ -1166,6 +1166,18 @@
       ],
       "description": "",
       "updatedAt": "2026-10-07T19:06:54+08:00"
+    },
+    {
+      "folder": "美化",
+      "name": "仿bubble气泡美化",
+      "type": "dir",
+      "path": "资源/美化/仿bubble气泡美化",
+      "files": [
+        "资源/美化/仿bubble气泡美化/bubble_.by_.json"
+      ],
+      "images": [],
+      "description": "",
+      "updatedAt": "2026-12-22T15:17:57+08:00"
     },
     {
       "folder": "美化",
