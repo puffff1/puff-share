@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:18:25.990Z",
+  "generatedAt": "2026-12-22T17:40:57.697Z",
   "folders": [
     {
       "name": "App",
@@ -13,7 +13,7 @@
     },
     {
       "name": "世界书",
-      "count": 17
+      "count": 18
     },
     {
       "name": "其他",
@@ -416,6 +416,18 @@
       ],
       "description": "",
       "updatedAt": "2026-09-23T18:13:50+08:00"
+    },
+    {
+      "folder": "世界书",
+      "name": "npc惹你没！！关于群像和npc剧情指导",
+      "type": "dir",
+      "path": "资源/世界书/npc惹你没！！关于群像和npc剧情指导",
+      "files": [
+        "资源/世界书/npc惹你没！！关于群像和npc剧情指导/关于群像和npc.txt"
+      ],
+      "images": [],
+      "description": "",
+      "updatedAt": "2026-12-23T01:40:22+08:00"
     },
     {
       "folder": "世界书",
