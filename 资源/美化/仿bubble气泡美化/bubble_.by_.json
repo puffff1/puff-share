@@ -1,0 +1,14 @@
+{
+  "kind": "puff-chat-thread-css-preset",
+  "version": 1,
+  "name": "仿bubble泡泡.by芒果太好吃",
+  "exportedAt": 1788870775952,
+  "presets": [
+    {
+      "id": "tcss_mtsnaos5_1kc7h",
+      "name": "泡泡",
+      "createdAt": "2026-09-08T12:28:00.629Z",
+      "css": "/* 白茶 · 对话气泡 */\n.chat-thread{\n  --dress-bubble-me-bg:#A584F9;\n  --dress-bubble-me-fg:#fff8f0;\n  --dress-bubble-them-bg:rgba(255,250,242,.96);\n  --dress-bubble-them-fg:#3a34c;\n}\n.chat-msg.is-them .chat-bubble,\nhtml[data-theme=\"dark\"] .chat-msg.is-them .chat-bubble{\n  background:var(--dress-bubble-them-bg);\n  color:var(--dress-bubble-them-fg);\n  border-radius:18px 18px 18px 6px;\n  border:1px solid rgba(120,100,70,.1);\n  box-shadow:0 2px 10px rgba(90,70,40,.05);\n}\n.chat-msg.is-me .chat-bubble,\nhtml[data-theme=\"dark\"] .chat-msg.is-me .chat-bubble{\n  background:var(--dress-bubble-me-bg);\n  color:var(--dress-bubble-me-fg);\n  border-radius:18px 18px 6px 18px;\n}"
+    }
+  ]
+}
