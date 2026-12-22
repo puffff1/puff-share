@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:44:11.223Z",
+  "generatedAt": "2026-12-22T06:12:57.529Z",
   "folders": [
     {
       "name": "App",
@@ -25,7 +25,7 @@
     },
     {
       "name": "美化",
-      "count": 75
+      "count": 76
     },
     {
       "name": "表情包",
@@ -1433,6 +1433,21 @@
       "images": [],
       "description": "",
       "updatedAt": "2026-09-25T14:12:18+08:00"
+    },
+    {
+      "folder": "美化",
+      "name": "奶黄色💛",
+      "type": "dir",
+      "path": "资源/美化/奶黄色💛",
+      "files": [
+        "资源/美化/奶黄色💛/简单换图标黄色系.json"
+      ],
+      "images": [
+        "资源/美化/奶黄色💛/IMG_3142.jpg",
+        "资源/美化/奶黄色💛/封面.jpg"
+      ],
+      "description": "",
+      "updatedAt": "2026-12-22T14:12:12+08:00"
     },
     {
       "folder": "美化",
