@@ -1,7 +1,7 @@
 {
   "schema": "puff_share_index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T04:59:54.972Z",
+  "generatedAt": "2026-12-31T11:47:20.311Z",
   "folders": [
     {
       "name": "App",
@@ -9,7 +9,7 @@
     },
     {
       "name": "repo",
-      "count": 13
+      "count": 14
     },
     {
       "name": "世界书",
@@ -338,6 +338,18 @@
       ],
       "description": "",
       "updatedAt": "2026-10-11T14:13:35+08:00"
+    },
+    {
+      "folder": "repo",
+      "name": "灰白色系",
+      "type": "dir",
+      "path": "资源/repo/灰白色系",
+      "files": [
+        "资源/repo/灰白色系/正文.txt"
+      ],
+      "images": [],
+      "description": "",
+      "updatedAt": "2026-12-31T19:46:33+08:00"
     },
     {
       "folder": "repo",
